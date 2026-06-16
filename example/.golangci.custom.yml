@@ -1,0 +1,19 @@
+# Extended config — same as .golangci.yml plus the argsline module plugin.
+# Only usable with the custom binary built by `golangci-lint custom`
+# (a plain golangci-lint fails on it with "unknown linters: argsline").
+version: "2"
+
+linters:
+  default: standard
+  enable:
+    - argsline
+  settings:
+    custom:
+      argsline:
+        type: module
+        description: arguments/parameters/results either all on one line or one per line
+        original-url: github.com/vovean/argsline
+        settings:
+          check-calls: true
+          check-params: true
+          check-results: true

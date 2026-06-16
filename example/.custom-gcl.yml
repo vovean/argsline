@@ -1,0 +1,10 @@
+# Build recipe for `golangci-lint custom`: produces ./bin/custom-gcl,
+# a golangci-lint binary with the argsline plugin compiled in.
+version: v2.11.3
+name: custom-gcl
+destination: ./bin
+plugins:
+  - module: github.com/vovean/argsline
+    # Local checkout. Replace `path` with `version: vX.Y.Z` once the module
+    # is published to a Go-proxy-reachable repository.
+    path: ..

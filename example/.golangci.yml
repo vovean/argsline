@@ -1,0 +1,5 @@
+# Base config — used by everyone, works with a plain golangci-lint binary.
+version: "2"
+
+linters:
+  default: standard

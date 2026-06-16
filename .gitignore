@@ -1,0 +1,4 @@
+bin/
+custom-gcl
+*.test
+.idea/
